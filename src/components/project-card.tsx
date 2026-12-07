@@ -12,7 +12,20 @@ function ProjectImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
   if (!src || imageError) {
-    return <div className="w-full h-48 bg-muted" />;
+    return (
+      <div className="relative w-full h-40 bg-linear-to-br from-muted/90 via-muted/40 to-background border-b border-border/80 flex items-center justify-center px-6 overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-[0.06] dark:opacity-[0.1]"
+          style={{
+            backgroundImage: "radial-gradient(currentColor 1px, transparent 1px)",
+            backgroundSize: "14px 14px",
+          }}
+        />
+        <span className="relative text-lg font-semibold tracking-tight text-foreground/85 text-center text-balance">
+          {alt}
+        </span>
+      </div>
+    );
   }
 
   return (
@@ -57,7 +70,7 @@ export function ProjectCard({
   return (
     <div
       className={cn(
-        "flex flex-col h-full border border-border rounded-xl overflow-hidden hover:ring-2 cursor-pointer hover:ring-muted transition-all duration-200",
+        "flex flex-col h-full border border-border/80 bg-card/60 rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.04),0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_28px_rgba(0,0,0,0.08)] dark:hover:shadow-[0_8px_28px_rgba(0,0,0,0.32)] hover:border-foreground/20 active:scale-[0.99] transition-all duration-200",
         className
       )}
     >

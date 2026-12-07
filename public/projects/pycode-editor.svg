@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0D1017"/>
+  <rect x="105" y="60" width="590" height="330" rx="18" fill="#141923" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="136" cy="88" r="6" fill="#EF4444"/>
+  <circle cx="156" cy="88" r="6" fill="#F59E0B"/>
+  <circle cx="176" cy="88" r="6" fill="#10B981"/>
+  <text x="205" y="92" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">main.py — Pycode Editor</text>
+  <line x1="105" y1="110" x2="695" y2="110" stroke="#1E293B"/>
+  <text x="135" y="152" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="15">def</text>
+  <text x="172" y="152" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="15">greet</text>
+  <text x="220" y="152" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="15">(name):</text>
+  <text x="160" y="184" fill="#C084FC" font-family="ui-monospace, monospace" font-size="15">return</text>
+  <text x="225" y="184" fill="#34D399" font-family="ui-monospace, monospace" font-size="15">f"Hello, {name}!"</text>
+  <rect x="135" y="245" width="530" height="110" rx="10" fill="#0B0E14" stroke="#1E293B"/>
+  <text x="155" y="275" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">OUTPUT</text>
+  <text x="155" y="305" fill="#34D399" font-family="ui-monospace, monospace" font-size="14">&gt;&gt;&gt; Hello, Shaizan!</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B0B10"/>
+  <rect x="100" y="65" width="600" height="320" rx="20" fill="#13131C" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="190" cy="145" r="28" fill="#6366F1"/>
+  <circle cx="255" cy="145" r="28" fill="#EC4899"/>
+  <circle cx="320" cy="145" r="28" fill="#10B981"/>
+  <circle cx="385" cy="145" r="28" fill="#F59E0B"/>
+  <rect x="460" y="116" width="200" height="58" rx="12" fill="#1D1D2B" stroke="#2E2E42"/>
+  <text x="480" y="141" fill="#C7D2FE" font-family="ui-monospace, monospace" font-size="12">TOKENS &amp; STYLES</text>
+  <text x="480" y="162" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">79 Styles • 192 Palettes</text>
+  <rect x="155" y="220" width="505" height="90" rx="14" fill="#181824" stroke="#2A2A3D"/>
+  <text x="180" y="256" fill="#E0E7FF" font-family="system-ui, sans-serif" font-size="22" font-weight="700">UI/UX Pro Max Skill</text>
+  <text x="180" y="286" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Cross-platform Design Intelligence • Typography • WCAG AA</text>
+</svg>

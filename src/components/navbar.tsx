@@ -1,5 +1,6 @@
 import { Dock, DockIcon } from "@/components/magicui/dock";
 import { ModeToggle } from "@/components/mode-toggle";
+import { LiquidGlass } from "@/components/ui/liquid-glass";
 import { Separator } from "@/components/ui/separator";
 import {
   Tooltip,
@@ -11,8 +12,20 @@ import { DATA } from "@/data/resume";
 
 export default function Navbar() {
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30">
-      <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit mx-auto flex gap-2 border bg-card/90 backdrop-blur-3xl shadow-[0_0_10px_3px] shadow-primary/5">
+    <div className="pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-30 flex justify-center">
+      <LiquidGlass
+        radius={999}
+        bevelDepth={14}
+        scale={42}
+        aberration={3}
+        frost={0.5}
+        tint={0.12}
+        className="pointer-events-auto border border-black/8 dark:border-white/15 shadow-[0_8px_32px_rgba(0,0,0,0.12)]"
+      >
+        <Dock
+          magnification={52}
+          className="z-50 relative h-[60px] px-2.5 py-2 w-fit mx-auto flex items-center gap-2 border-0 bg-transparent"
+        >
         {DATA.navbar.map((item) => {
           const isExternal = item.href.startsWith("http");
           return (
@@ -22,8 +35,10 @@ export default function Navbar() {
                   href={item.href}
                   target={isExternal ? "_blank" : undefined}
                   rel={isExternal ? "noopener noreferrer" : undefined}
+                  aria-label={item.label}
+                  className="rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-95 transition-transform"
                 >
-                  <DockIcon className="rounded-3xl cursor-pointer size-full bg-background p-0 text-muted-foreground hover:text-foreground hover:bg-muted backdrop-blur-3xl border border-border transition-colors">
+                  <DockIcon className="rounded-full cursor-pointer size-full bg-background/80 p-0 text-muted-foreground hover:text-foreground hover:bg-muted/80 border border-border/70 transition-colors">
                     <item.icon className="size-full rounded-sm overflow-hidden object-contain" />
                   </DockIcon>
                 </a>
@@ -55,8 +70,10 @@ export default function Navbar() {
                     href={social.url}
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
+                    aria-label={name}
+                    className="rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-95 transition-transform"
                   >
-                    <DockIcon className="rounded-3xl cursor-pointer size-full bg-background p-0 text-muted-foreground hover:text-foreground hover:bg-muted backdrop-blur-3xl border border-border transition-colors">
+                    <DockIcon className="rounded-full cursor-pointer size-full bg-background/80 p-0 text-muted-foreground hover:text-foreground hover:bg-muted/80 border border-border/70 transition-colors">
                       <IconComponent className="size-full rounded-sm overflow-hidden object-contain" />
                     </DockIcon>
                   </a>
@@ -92,6 +109,7 @@ export default function Navbar() {
           </TooltipContent>
         </Tooltip>
       </Dock>
+      </LiquidGlass>
     </div>
   );
 }
